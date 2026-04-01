@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swagat Kolhe - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Calibri', 'Arial', sans-serif;
+            font-size: 11pt;
+            line-height: 1.4;
+            color: #333;
+            max-width: 8.5in;
+            margin: 0 auto;
+            padding: 0.5in;
+            background: white;
+        }
+
+        h1 {
+            font-size: 24pt;
+            font-weight: bold;
+            color: #1a1a1a;
+            text-align: center;
+            margin-bottom: 2px;
+        }
+
+        .title {
+            font-size: 14pt;
+            color: #2563eb;
+            text-align: center;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .contact-info {
+            text-align: center;
+            font-size: 10pt;
+            color: #555;
+            margin-bottom: 16px;
+        }
+
+        .contact-info span {
+            margin: 0 8px;
+        }
+
+        h2 {
+            font-size: 12pt;
+            font-weight: bold;
+            color: #1a1a1a;
+            text-transform: uppercase;
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 4px;
+            margin-top: 16px;
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+        }
+
+        h3 {
+            font-size: 11pt;
+            font-weight: bold;
+            color: #1a1a1a;
+            margin-bottom: 2px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 2px;
+        }
+
+        .company {
+            font-size: 11pt;
+            font-weight: 600;
+            color: #2563eb;
+        }
+
+        .location-date {
+            font-size: 10pt;
+            color: #666;
+            font-style: italic;
+        }
+
+        .summary {
+            text-align: justify;
+            margin-bottom: 8px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 180px 1fr;
+            gap: 4px 12px;
+            font-size: 10pt;
+        }
+
+        .skill-category {
+            font-weight: bold;
+            color: #1a1a1a;
+        }
+
+        .skill-items {
+            color: #444;
+        }
+
+        ul {
+            margin-left: 18px;
+            margin-bottom: 12px;
+        }
+
+        li {
+            margin-bottom: 4px;
+            text-align: justify;
+        }
+
+        .experience-section {
+            margin-bottom: 14px;
+        }
+
+        .domains-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4px 20px;
+            font-size: 10pt;
+        }
+
+        .domain-item {
+            margin-bottom: 4px;
+        }
+
+        .domain-title {
+            font-weight: bold;
+            color: #1a1a1a;
+        }
+
+        .certifications-list, .education-list {
+            margin-left: 0;
+            list-style: none;
+        }
+
+        .certifications-list li, .education-list li {
+            margin-bottom: 6px;
+        }
+
+        .cert-name, .edu-degree {
+            font-weight: bold;
+        }
+
+        .cert-issuer, .edu-institution {
+            color: #2563eb;
+        }
+
+        .achievements-list {
+            columns: 2;
+            column-gap: 20px;
+        }
+
+        .achievements-list li {
+            break-inside: avoid;
+        }
+
+        @media print {
+            body {
+                padding: 0.4in;
+            }
+
+            h2 {
+                page-break-after: avoid;
+            }
+
+            .experience-section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>SWAGAT KOLHE</h1>
+    <div class="title">Technical Lead / Senior Software Engineer</div>
+    <div class="contact-info">
+        <span>Frisco, TX, USA</span> |
+        <span>kolhe.swagat@gmail.com</span> |
+        <span>+1 (913) 712-6842</span> |
+        <span>linkedin.com/in/swagat-kolhe-63840851</span> |
+        <span>github.com/swagat-kolhe</span>
+    </div>
+
+    <h2>Professional Summary</h2>
+    <p class="summary">
+        Results-driven Technical Lead and Senior Software Engineer with 12+ years of progressive experience in designing, developing, and deploying enterprise-grade applications. Proven expertise in Java/J2EE, Spring Boot, microservices architecture, and cloud technologies (AWS, SAP BTP). Demonstrated leadership in modernizing legacy systems, leading cross-functional teams, and delivering scalable solutions for Fortune 500 clients across telecommunications, automotive, and BFSI domains. Passionate about emerging technologies including AI/ML, LLM applications, and workflow orchestration.
+    </p>
+
+    <h2>Core Competencies</h2>
+    <div class="skills-grid">
+        <div class="skill-category">Programming & Frameworks:</div>
+        <div class="skill-items">Java, J2EE, Spring Boot, Spring MVC, Spring Cloud, Spring Security, Hibernate, JPA, GraphQL, Node.js</div>
+
+        <div class="skill-category">SAP Technologies:</div>
+        <div class="skill-items">SAP BTP, SAP HANA, SAP CAP, SAP Ariba, SAP Fiori/UI5, SAP Integration Suite</div>
+
+        <div class="skill-category">Cloud & DevOps:</div>
+        <div class="skill-items">AWS (EC2, S3, Lambda, EKS, SQS, Kinesis, API Gateway), Docker, Kubernetes, Jenkins, CI/CD, Terraform</div>
+
+        <div class="skill-category">Messaging & Streaming:</div>
+        <div class="skill-items">Apache Kafka, RabbitMQ, ActiveMQ, IBM MQ, JMS, MQTT</div>
+
+        <div class="skill-category">Databases:</div>
+        <div class="skill-items">PostgreSQL, Oracle, MySQL, MongoDB, Redis, Elasticsearch, Cassandra</div>
+
+        <div class="skill-category">AI & Machine Learning:</div>
+        <div class="skill-items">OpenAI API, LangChain, Prompt Engineering, RAG, Vector Databases</div>
+
+        <div class="skill-category">Architecture & Patterns:</div>
+        <div class="skill-items">Microservices, Domain-Driven Design (DDD), Test-Driven Development (TDD), SAGA, CQRS, Event-Driven Architecture</div>
+    </div>
+
+    <h2>Professional Experience</h2>
+
+    <div class="experience-section">
+        <h3>Technical Lead / Senior Developer</h3>
+        <div class="job-header">
+            <span class="company">SAP Ariba Inc</span>
+            <span class="location-date">Plano, TX, USA | November 2023 – Present</span>
+        </div>
+        <ul>
+            <li>Spearheaded the modernization of SAP Business Network, transforming a legacy monolithic application into a scalable microservices architecture, resulting in improved system performance and maintainability</li>
+            <li>Led and mentored a cross-functional team of 7 engineers, coordinating seamlessly with offshore teams in India and China to deliver projects on time and within scope</li>
+            <li>Architected and executed the migration of on-premises infrastructure to SAP BTP Cloud, leveraging SAP CAP framework, Spring Boot, Kafka, and Kubernetes to achieve enhanced scalability and reduced operational costs</li>
+            <li>Championed clean architecture principles including Domain-Driven Design (DDD), Test-Driven Development (TDD), SAGA patterns, and CQRS to deliver robust, maintainable microservices</li>
+            <li>Engineered scalable, fault-tolerant workflow orchestration using Temporal.io, significantly improving reliability and observability of distributed background processes</li>
+            <li>Led the migration of legacy asynchronous systems to Temporal, eliminating manual intervention requirements and reducing failure recovery time by 60%</li>
+            <li>Established robust CI/CD pipelines using ADO Hyperspace, integrating comprehensive security scanning with SonarQube, Checkmarx, and Black Duck to ensure code quality and vulnerability-free releases</li>
+            <li>Implemented enterprise-grade observability solutions using Dynatrace APM and Splunk logging, enabling proactive monitoring and rapid incident resolution</li>
+            <li>Pioneered the development of LLM-powered applications using OpenAI API, building custom AI agents and tools that enhanced operational efficiency and user experience</li>
+            <li>Designed and implemented advanced prompt engineering strategies to optimize AI model outputs, delivering contextually relevant and high-quality responses</li>
+        </ul>
+    </div>
+
+    <div class="experience-section">
+        <h3>Lead Software Engineer</h3>
+        <div class="job-header">
+            <span class="company">Globallogic Inc (Hitachi Group)</span>
+            <span class="location-date">Overland Park, KS, USA | September 2018 – October 2023</span>
+        </div>
+        <ul>
+            <li>Directed project development and architectural strategy while mentoring a team of engineers, fostering professional growth and technical excellence</li>
+            <li>Architected highly scalable distributed systems utilizing messaging technologies including Apache Kafka, ActiveMQ, RabbitMQ, and IBM MQ to handle millions of events daily</li>
+            <li>Leveraged cutting-edge technologies and frameworks including Spring Boot, Spring Security, Spring Batch, Spring Cloud, and Hibernate to deliver enterprise-grade solutions</li>
+            <li>Designed and optimized database architectures across RDBMS (Oracle, MySQL, PostgreSQL) and NoSQL (Redis, MongoDB, Elasticsearch, Cassandra) platforms</li>
+            <li>Architected cloud-native solutions on AWS, leveraging EC2, S3, Lambda, API Gateway, SQS, Kinesis, and CloudWatch to build highly available, cost-effective applications</li>
+            <li>Strengthened application security by implementing OAuth 2.0, SSO, SAML, and JWT authentication mechanisms, ensuring compliance with enterprise security standards</li>
+            <li>Ensured regulatory compliance with PCI-DSS, HIPAA, PHI, PII, and SOC2 standards, conducting security audits and implementing necessary controls</li>
+            <li>Deployed containerized microservices using Docker and Kubernetes/AWS EKS, achieving improved scalability and resource utilization</li>
+            <li>Automated CI/CD pipelines using Jenkins, Maven, and Gradle, reducing deployment time by 40% and enabling faster release cycles</li>
+            <li>Conducted thorough code reviews for team members, providing constructive feedback and ensuring adherence to coding standards and best practices</li>
+        </ul>
+    </div>
+
+    <div class="experience-section">
+        <h3>Associate Consultant</h3>
+        <div class="job-header">
+            <span class="company">Globallogic India Pvt Ltd</span>
+            <span class="location-date">Nagpur, India | October 2013 – August 2018</span>
+        </div>
+        <ul>
+            <li>Developed enterprise applications using Java/J2EE technologies including JDBC, JSP, Servlets, multithreading, and Collections framework</li>
+            <li>Designed and implemented RESTful and SOAP web services, enabling seamless integration with external systems and third-party applications</li>
+            <li>Integrated payment gateway solutions including PayPal, Braintree, and Cardinal Commerce, as well as ERP systems (SAP, Ariba, Oracle Cloud, QuickBooks)</li>
+            <li>Developed comprehensive test automation suites using Mockito, TestNG, Selenium, and TOSCA frameworks, achieving 85%+ code coverage</li>
+            <li>Pioneered voice-based AI application development using AWS Alexa Skills, Google Assistant, and IBM Watson, delivering innovative user experiences</li>
+            <li>Built real-time analytics dashboards using Grafana and AWS CloudWatch Insights, providing stakeholders with actionable business intelligence</li>
+            <li>Optimized application performance through systematic profiling, thread dump analysis, and SQL query tuning, achieving 30% improvement in response times</li>
+            <li>Conducted thorough Root Cause Analysis (RCA) for production incidents, communicating findings and remediation plans to stakeholders</li>
+        </ul>
+    </div>
+
+    <h2>Domain Expertise</h2>
+    <div class="domains-grid">
+        <div class="domain-item"><span class="domain-title">Enterprise Procurement (SAP):</span> SAP Business Network, Procurement Workflows, Supply Chain Management, Spend Analytics</div>
+        <div class="domain-item"><span class="domain-title">Telecommunications:</span> Customer Management Platforms, Billing Systems, Real-time Data Processing</div>
+        <div class="domain-item"><span class="domain-title">Automotive:</span> Connected Vehicle Solutions, Dealer Management Systems, Telematics, Supply Chain</div>
+        <div class="domain-item"><span class="domain-title">BFSI:</span> Transaction Processing, Regulatory Compliance, Fraud Detection, Payment Integrations</div>
+    </div>
+
+    <h2>Certifications</h2>
+    <ul class="certifications-list">
+        <li><span class="cert-name">AWS Certified Solutions Architect – Associate</span> | <span class="cert-issuer">Amazon Web Services</span></li>
+        <li><span class="cert-name">Sun Certified Java Programmer (SCJP)</span> | <span class="cert-issuer">Oracle/Sun Microsystems</span></li>
+    </ul>
+
+    <h2>Education</h2>
+    <ul class="education-list">
+        <li><span class="edu-degree">Post Graduate Diploma in Advanced Computing</span> | <span class="edu-institution">CDAC ACTS, Pune, India</span> | 2013</li>
+        <li><span class="edu-degree">Bachelor of Engineering in Computer Science</span> | <span class="edu-institution">RTMNU University, Nagpur, India</span> | 2012</li>
+        <li><span class="edu-degree">Diploma in Computer Technology</span> | <span class="edu-institution">MSBTE, Nagpur, India</span> | 2009</li>
+    </ul>
+
+    <h2>Key Achievements</h2>
+    <ul class="achievements-list">
+        <li>Successfully modernized SAP Business Network from monolithic to microservices architecture</li>
+        <li>Reduced failure recovery time by 60% through Temporal.io workflow implementation</li>
+        <li>Decreased deployment time by 40% through CI/CD pipeline automation</li>
+        <li>Achieved 85%+ code coverage through comprehensive test automation</li>
+        <li>Improved application response times by 30% through performance optimization</li>
+        <li>Led cross-functional teams of 7+ engineers across multiple geographies</li>
+        <li>Delivered solutions for 10+ Fortune 500 clients across 4 industry domains</li>
+    </ul>
+</body>
+</html>
